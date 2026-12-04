@@ -1,0 +1,15 @@
+{
+  "name": "portfolio-ilaria-maria-testa",
+  "version": "1.0.0",
+  "description": "Portfolio di Ilaria Maria Testa, graphic designer",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": ["portfolio", "design"],
+  "author": "Ilaria Maria Testa",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
